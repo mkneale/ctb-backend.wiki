@@ -1,6 +1,19 @@
-Welcome to the ctb-backend wiki!
+### Welcome to the ctb-backend wiki!
 
 ![Sleepy Oleg](https://media.giphy.com/media/j6Yj5PwTScZcYlglXA/giphy.gif)
 
 Link to the frontend REACT app is [here](https://github.com/LornaRoberts/ctb-react).
 
+### Daily Routine:
+ - Stand up 10 am,
+ - Stand down -5 pm,
+ - Nominate a daily leader who's in charge of leading the above, Retros and Sprint Plannings/Revisions.
+
+### Retro routine:
+ - Once a week,
+ - Let's continue using the Miro board.
+
+### Sprints:
+ - Twice a week,
+ - Followed by Sprint planning,
+ - Concluded with a Sprint Revision.
