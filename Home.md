@@ -4,6 +4,8 @@
 
 Link to the frontend REACT app is [here](https://github.com/LornaRoberts/ctb-react).
 
+Link to the Trello board is [here](https://trello.com/invite/b/2hNqmiZN/e87a05c53571c3cbbbd0017b7798a97d/comparethebudgetapp).
+
 ### Daily Routine:
  - Stand up 10 am,
  - Stand down -5 pm,
