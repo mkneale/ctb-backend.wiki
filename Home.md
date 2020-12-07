@@ -8,6 +8,8 @@ Link to the Trello board is [here](https://trello.com/invite/b/2hNqmiZN/e87a05c5
 
 Link to Miro board is [here](https://miro.com/app/board/o9J_lcRWB3c=/).
 
+Link to Lucid Chart that shows our realisation of user [interface](https://lucid.app/lucidchart/ebb67f95-22d5-42df-bb14-97ce26736568/edit?beaconFlowId=207CD33455EE90AC&page=0_0#?folder_id=home&browser=icon).
+
 ### Daily Routine:
  - Stand up 10 am,
  - Stand down -5 pm,
