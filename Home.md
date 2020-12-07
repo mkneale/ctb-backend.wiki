@@ -4,7 +4,7 @@
 
 Link to the frontend REACT app is [here](https://github.com/LornaRoberts/ctb-react).
 
-Link to the Trello board is [here](https://trello.com/invite/b/2hNqmiZN/e87a05c53571c3cbbbd0017b7798a97d/comparethebudgetapp).
+Link to the Trello board is [here](https://trello.com/b/2hNqmiZN/comparethebudgetapp).
 
 Link to Miro board is [here](https://miro.com/app/board/o9J_lcRWB3c=/).
 
