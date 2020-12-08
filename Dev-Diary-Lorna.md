@@ -1,1 +1,68 @@
-Tay
+# Day 1, 7th December 2020
+
+Today was primarily about orientating ourselves and setting up. We mob installed our software and dependencies, decided on the MVP and wrote up the user stories. We also mocked up the frontend of the MVC using Balsamiq and set up the Wiki. 
+
+# Day 2, 8th December 2020
+
+Overnight, Ben had written up the API endpoints. He also told us about dividing tickets 'vertically' rather than 'horizontally' so that a person has complete ownership of a ticket from back to front. We started the day with sorting out the first tickets and I went on a team with Heather and Krzysztof in order to allow us to add a new spend to the database. We began with Krzysztof showing us how he'd just learned to set up a database linking it to the .env file. A useful article on the subject is [here](https://forum.freecodecamp.org/t/how-to-store-a-mongodb-username-and-password-persistently-using-dotenv/50994)
+
+We then moved on to testing the database schema. Krzysztof had learned about Jest in the previous project and we adapted those tests to fit our new tasks. I learned a couple of new things. Firstly, the use of 'done' within an asynchronous function in Jest e.g.
+
+```
+it('returns all the records', function(done) {
+    Spend.find(function(error, spends) {
+      expect(error).toBeNull();
+      expect(spends).toEqual([]);
+      done();
+    })
+```
+Done is used here basically suspending the error until after the function is completed when it makes sure that any error is thrown and we know about it rather than being hidden in away in the function. Admittedly, I need to become a bit clearer on it as it also involves promises. 
+
+Later on, we worked on the Spend component in the backend which was reasonably straightforward. After this we moved onto the frontend.  Krzysztof was needed to help with a problem in the other half of the team, so Heather and I made an attempt at understanding the code and making some changes. However, I was finding it tricky to extract the code we didn't need and to understand how the even handler was working.  After a break for dinner, I returned to the task and managed to send a 'spend' to the database successfully. Part of thehe code is below:
+
+```
+unction NewSpend(){
+
+      const [date, setDate] = useState("");
+      const [spend, setSpend] = useState("");
+      const [cat, setCat] = useState("");
+      const [cost, setCost] = useState("");
+
+
+
+
+      function refreshPage() {
+        window.location.reload(false);
+      }
+
+      const handleSubmit = (evt) => {
+          console.log("handleSubmit is fired");
+          evt.preventDefault();
+          setDate(date);
+          setSpend(spend);
+          setCat(cat);
+          setCost(cost);
+           postSpend(date, spend, cat, cost);
+           console.log("spend posted")
+           //refreshPage();
+      }
+
+      async function postSpend(date, spend, cat, cost) {
+          const url = 'http://localhost:3080/spends'
+          await fetch(url, {
+            method: 'POST',
+            mode: 'cors',
+            body: JSON.stringify({dateSpent: date, itemSpent: spend, itemCat: cat, itemCost: cost}),
+            headers: {'Content-Type': 'application/json'},
+           })
+          .then(function(resp) { return resp.json() }) // Convert data to json
+          .then(function(data) {
+            console.log('Success', data);
+          })
+          .catch(function(error) {
+          });
+          }
+
+```
+
+### Outcome: I have successfully completed a ticket learning about how data is picked up from a form to comprise the post request. I also found Ben's explanation of 'vertical' splitting of work tasks to be novel. 
