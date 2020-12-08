@@ -21,7 +21,7 @@ Done is used here basically suspending the error until after the function is com
 Later on, we worked on the Spend component in the backend which was reasonably straightforward. After this we moved onto the frontend.  Krzysztof was needed to help with a problem in the other half of the team, so Heather and I made an attempt at understanding the code and making some changes. However, I was finding it tricky to extract the code we didn't need and to understand how the even handler was working.  After a break for dinner, I returned to the task and managed to send a 'spend' to the database successfully. Part of thehe code is below:
 
 ```
-unction NewSpend(){
+function NewSpend(){
 
       const [date, setDate] = useState("");
       const [spend, setSpend] = useState("");
@@ -65,4 +65,5 @@ unction NewSpend(){
 
 ```
 
-### Outcome: I have successfully completed a ticket learning about how data is picked up from a form to comprise the post request. I also found Ben's explanation of 'vertical' splitting of work tasks to be novel. 
+### Outcome: 
+I have successfully completed a ticket learning about how data is picked up from a form to comprise the post request. I also found Ben's explanation of 'vertical' splitting of work tasks to be novel. 
