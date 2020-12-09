@@ -67,3 +67,6 @@ function NewSpend(){
 
 ### Outcome: 
 I have successfully completed a ticket learning about how data is picked up from a form to comprise the post request. I also found Ben's explanation of 'vertical' splitting of work tasks to be novel. 
+
+# Day 3, 9th December 2020
+https://blog.bitsrc.io/build-a-simple-modal-component-with-react-16decdc111a6
