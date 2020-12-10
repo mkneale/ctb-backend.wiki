@@ -69,4 +69,13 @@ function NewSpend(){
 I have successfully completed a ticket learning about how data is picked up from a form to comprise the post request. I also found Ben's explanation of 'vertical' splitting of work tasks to be novel. 
 
 # Day 3, 9th December 2020
-https://blog.bitsrc.io/build-a-simple-modal-component-with-react-16decdc111a6
+Today was more challenging. I was working with Heather and we were tasked to put the 'single spend' component onto the front page. I have to admit that I was taking a bottom up approach- build the smallest component first. However, I later discovered that I really needed to have a top down approach for the sake of props. This fundamental misunderstanding took up time and Melissa, who we had joined during the afternoon, ended up coding it quickly.
+
+Later on, we picked up the ticket to build the modal for the 'add a spend' which we had decided would look better as a pop-up rather than a page of its own. I tried a couple of different tutorials which didn't work until I found the [following](https://blog.bitsrc.io/build-a-simple-modal-component-with-react-16decdc111a6).
+
+It's actually reasonably straightforward. You are coding a modal within the component in which it will appear and are simply altering its shown state.
+
+I also used Bootstrap to style tables for the first time. 
+
+### Outcome
+I felt happier knowing I had again contributed to the team with the modal and table styling. The next step will be to test the modal using Cypress.
