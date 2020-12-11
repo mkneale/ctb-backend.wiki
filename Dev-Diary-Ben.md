@@ -17,6 +17,8 @@ Wednesday
 Sorted the totals issue and got it all PR'd, reviewed and merged.  Decided on a modal to display the add component (which Lorna completed).
 By the end of the day we had most of the MVP complete.
 
+I spent some time documenting the APIs so that we all had a good understanding of the requirements and what the shape of the data in the responses would look like.
+
 Thursday
 
 We did some work together to make sure that we had a good component structure and reflected that in the folder structure.   
