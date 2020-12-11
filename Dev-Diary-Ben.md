@@ -1,1 +1,22 @@
-Yay
+Monday
+
+Got the newest members of the team up to speed and set out some ways of working and lessons learned from the previous project.  This included things like using branches and PR's often.  We decided on the focus of the project after a pitch from Lorna.
+
+As a mob we created tickets for the set up tasks on a trello board, wrote user stories and designed the UI in Balsamic.  This gave the whole team a good understanding of the task at hand.  We agreed what stories would for the MVP after discussion with Leo.
+
+We then mobbed on all of the set up tasks so that we all had access to the github repos and they had working node/express and react apps in.
+
+Tuesday
+
+We mobbed on the database schema and got the first API endpoint built and tested with postman.  We also worked out how to connect to MongoDB Atlas in the cloud for both testing and production.  This involved the use of .env files to secure our BD access details.
+
+We split into 2 teams and started on the first 2 tickets.  On team built the "Add" function and the other team worked on the totals.  I worked on the totals part.  We had some issues with async functions but got this resolved with some assistance from Leo the next day.  In trying to solve this I learned a lot about Javascript promises and async stuff.
+
+Wednesday
+
+Sorted the totals issue and got it all PR'd, reviewed and merged.  Decided on a modal to display the add component (which Lorna completed).
+By the end of the day we had most of the MVP complete.
+
+Thursday
+
+We did some work together to make sure that we had a good component structure and reflected that in the folder structure.   
