@@ -21,4 +21,12 @@ I spent some time documenting the APIs so that we all had a good understanding o
 
 Thursday
 
-We did some work together to make sure that we had a good component structure and reflected that in the folder structure.   
+We did some work together to make sure that we had a good component structure and reflected that in the folder structure. 
+
+Friday
+
+Worked solo then helped one of the other teams with the API.
+
+Saturday and Sunday
+
+Worked on the login tickets and sorted all of the security.  Added/changed API routes to accommodate users.
