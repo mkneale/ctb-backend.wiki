@@ -79,3 +79,18 @@ I also used Bootstrap to style tables for the first time.
 
 ### Outcome
 I felt happier knowing I had again contributed to the team with the modal and table styling. The next step will be to test the modal using Cypress.
+
+# Day 4, 10th December 2020
+Spent the afternoon editing the 'spends' log. This involved the backend for editing, the React layout and the modal form. 
+
+# Day 5, 11th December 2020
+Worked with Krzysztof on copying over the the frontend of Expenses. We had a couple of blockers relating to the controller but Ben was able to guide us on this.
+
+Spent the evening working on the CSS of the site. Started by researching colour psychology. Examples of how this is used by brands are below: 
+
+![Chart showing how colour is used by brands to convey meaning](https://www.fermanaghenterprise.com/17341-2/)
+
+I decided on yellow(gold) and purple to convey wealth and wisdom. I worked through the modals making sure they were properly set up for Bootstrap.
+
+# Day 7, 13th December 2020
+I returned to the CSS to fix some misbehaving buttons which were moving position on hover.  I found this was related to how I had centered them. I also gave the buttons a darker color on hover to upgrade the user experience. The site was not responsive so I used media queries to set up break points for small mobile, regular mobile, Ipad, desktop and large screens. Lastly, due to other changes, the hamburger menu had stopped working so I fixed this issue and it drops down again as intended at smaller sizes. 
