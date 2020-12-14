@@ -88,7 +88,7 @@ Worked with Krzysztof on copying over the the frontend of Expenses. We had a cou
 
 Spent the evening working on the CSS of the site. Started by researching colour psychology. Examples of how this is used by brands are below: 
 
-![Chart showing how colour is used by brands to convey meaning](https://www.fermanaghenterprise.com/17341-2/)
+![Chart showing how colour is used by brands to convey meaning](https://www.fermanaghenterprise.com/wp-content/uploads/2018/03/5-17-emotion.png)
 
 I decided on yellow(gold) and purple to convey wealth and wisdom. I worked through the modals making sure they were properly set up for Bootstrap.
 
