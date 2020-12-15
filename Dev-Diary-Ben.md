@@ -30,3 +30,15 @@ Worked solo then helped one of the other teams with the API.
 Saturday and Sunday
 
 Worked on the login tickets and sorted all of the security.  Added/changed API routes to accommodate users.
+
+Monday
+
+We had a retro which was good.  Similar points raise from everybody which highlighted how well we were working as a team.
+
+We then spent a good portion of the morning getting out latest merges in order and planning out more stories for the feature we were going to add in the next sprint.  Krzysztof had done some work in Balsamic that helped the team visualise the new features. 
+
+Krzysztof and I worked on the archive section and had some fun working out the logic.  We worked on in the evening to resolve the remaining issues and completed the feature.
+
+Tuesday
+
+Started early and added month names to the modals.  Helped 
