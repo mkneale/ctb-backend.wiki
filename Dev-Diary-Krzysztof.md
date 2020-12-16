@@ -28,3 +28,17 @@ As for the coding and tech setup I personally contributed over the past two days
 # Outcomes and Learning plans.
 
 The time I spend in this sprint really well filled in my goals for development from the earlier part of the week. I learned a lot about correct routing in `REACT` and feel more confident with it now. As for the overall reflection on the project, now it really is time to gain momentum, finish up the authentication feature, tweak the `expenses` functionality and increase the test coverage.
+
+# Short log from 14/12/20 to 15/12/20.
+
+This beginning of a new week brought se together in adding finishing touches to the UI and applying last new features to our project. Now, the project is in its final form, it only requires more edge case testing and deployment. 
+
+As for the coding and tech setup I personally contributed over the past two days, the list is following:
+ - I implemented both, front and backend parts to bring in the feature of customising your income as a user.
+ - Together with Heather we made sure that spends and totals of spends are displayed only for the present month,
+ - I was involved and did big chunk of creating Archives with Ben, especially in early stages where I managed to change the backend and make fetches to it at the frontend. 
+ - I have also implemented a whole logic and unpolished frontend to a home view which displays breakdown of users income, spends, expenses and money left per day unit next month.
+
+# Outcomes and Learning plans.
+
+The time I spend in this sprint really well filled in my goals for development from the earlier part of the week previous. I improved my confidence in creating and inserting new components in REACT, had also a chance to work on some more complex fetching which proved very interesting.
