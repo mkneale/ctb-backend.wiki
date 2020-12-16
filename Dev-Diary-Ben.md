@@ -42,3 +42,7 @@ Krzysztof and I worked on the archive section and had some fun working out the l
 ## Tuesday
 
 Started early and added month names to the modals.  Helped with the bar chart things and later came back to help change it over to display categories.  This had us stumped for a while as we got caught up in arrays but then we reminded ourselves that Javascript likes objects so we built an object with the categories as keys and updated the values.  A minor frustration here was that += didn't work and the alternative looked clunky but did work.  In the end it was only 3 lines of code to complete the whole task!
+
+## Wednesday
+
+As we have a working app we worked on deploying both the backend and frontend to Heroku.  The backend deployment took some changes to the app.js and bin/www files to resolve.  It proved useful that we had set up a staging branch below main as we could then use main just for deploying prod code to Heroku.  The react frontend needed the dotenv adding as a dependancy and we then changed all of the API fetch URLs to use the .env value.  It was really cool to get it working and get the project hosted.
