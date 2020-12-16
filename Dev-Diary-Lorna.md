@@ -93,11 +93,22 @@ Spent the evening working on the CSS of the site. Started by researching colour 
 I decided on yellow(gold) and purple to convey wealth and wisdom. I worked through the modals making sure they were properly set up for Bootstrap.
 
 # Day 7, 13th December 2020
-I returned to the CSS to fix some misbehaving buttons which were moving position on hover.  I found this was related to how I had centered them. I also gave the buttons a darker color on hover to upgrade the user experience. The site was not responsive so I used media queries to set up break points for small mobile, regular mobile, Ipad, desktop and large screens. Lastly, due to other changes, the hamburger menu had stopped working so I fixed this issue and it drops down again as intended at smaller sizes. 
+I returned to the CSS to fix some misbehaving buttons which were moving position on hover.  I found this was related to how I had centred them. I also gave the buttons a darker colour on hover to upgrade the user experience. The site was not responsive so I used media queries to set up break points for small mobile, regular mobile, I-pad, desktop and large screens. Lastly, due to other changes, the hamburger menu had stopped working so I fixed this issue and it drops down again as intended at smaller sizes. 
 
 # Day 8, 14th December 2020
+The morning was spent planning the last sprint. The afternoon, I spent with Giorgio as we were tasked with creating a graph showing the monthly expenses. We used chart-react-2. Admittedly, we did struggle quite a bit until I found the [following tutorial](https://www.youtube.com/watch?v=A5KaLpqzRi4) which I was able to follow enough to get our own graph showing on the page. However, it was any data as we were struggling to get the data out of the objects via props. I worked quite late tonight but had to eventually retire.
+
 
 # Day 9, 15th December 2020
+I worked with Ben who helped me through getting the props to cascade down several levels from the parent component to the bar chart component. This gave us the data in the graph showing the purchases versus costs. However, it was pointed out that we really wanted to know how much was spent in each category. So Ben, Giorgio and myself worked on getting the data in the categories to firstly make an object that held a list of categories as keys and list of added up costs as the values. Full credit needs to go to Ben for the elegant solution below:
+
+```
+let spendsByCategory = {};
+
+  props.items[0].map((item) => spendsByCategory[item.itemCat] = 0);
+  props.items[0].map((item) => spendsByCategory[item.itemCat] = (spendsByCategory[item.itemCat] + parseFloat(item.itemCost)) );
+
+```
 
 # Day 10, 16th December 2020
 Today, it was more a matter of small adjustments. I worked on the CSS with Melissa to make the spends in the spending log align nicely. 
@@ -119,3 +130,5 @@ options={{
 ```
 
 Later on, Heather had made a new logo for the team and so I inserted this into the css and made some sizing adjustments based on feedback.
+### Outcome
+All that seems largely left is to prep for the presentation on Friday. We have a dry run tomorrow afternoon at 2.15pm.
