@@ -94,3 +94,28 @@ I decided on yellow(gold) and purple to convey wealth and wisdom. I worked throu
 
 # Day 7, 13th December 2020
 I returned to the CSS to fix some misbehaving buttons which were moving position on hover.  I found this was related to how I had centered them. I also gave the buttons a darker color on hover to upgrade the user experience. The site was not responsive so I used media queries to set up break points for small mobile, regular mobile, Ipad, desktop and large screens. Lastly, due to other changes, the hamburger menu had stopped working so I fixed this issue and it drops down again as intended at smaller sizes. 
+
+# Day 8, 14th December 2020
+
+# Day 9, 15th December 2020
+
+# Day 10, 16th December 2020
+Today, it was more a matter of small adjustments. I worked on the CSS with Melissa to make the spends in the spending log align nicely. 
+I also went back to the bar graph where I made it so that the chart y-axis started at 0, rather than the smallest of the given totals.
+```
+options={{
+     legend: {
+       display: false
+     },
+     scales: {
+       yAxes: [{
+         ticks: {
+            min: 0,
+            stepSize: 5
+          }
+        }]
+       }
+   }}
+```
+
+Later on, Heather had made a new logo for the team and so I inserted this into the css and made some sizing adjustments based on feedback.
