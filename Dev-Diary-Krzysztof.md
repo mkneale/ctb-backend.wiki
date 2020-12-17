@@ -42,3 +42,19 @@ As for the coding and tech setup I personally contributed over the past two days
 # Outcomes and Learning plans.
 
 The time I spend in this sprint really well filled in my goals for development from the earlier part of the week previous. I improved my confidence in creating and inserting new components in REACT, had also a chance to work on some more complex fetching which proved very interesting.
+
+# Short log from 16/12/20 to 17/12/20.
+
+This being a final stage of the project, required us to make sure that the application works and is okay to deal with any edge cases brought up by any potential users. It also was time to deploy both, backend and frontend and also create and practice our demo presentation.
+
+
+As for the coding and tech setup I personally contributed over the past two days, the list is following:
+ - Deployment of of the project, both in back and frontend,
+ - Cleaning up the code bases from unnnecesary repetitions, graded out code, console logs etc.
+ - Last minute bug fixing,
+ - Brain storming and planning the presentation,
+ - Creating and preparing to deliver a part of presentation about tech stack and tools we have used and how were those applied.
+
+# Outcomes and Learning plans.
+
+The code is ready and we are all prepared for the presentation, we have gathered and documented evidence of our work and made sure to deploy the actual product. 
